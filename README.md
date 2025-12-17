@@ -1,11 +1,11 @@
-# Hello, I'm Louis Foujols 👋
+# Hello, I'm Louis Foujols
 
 **MSc Engineering Student at ISAE-Supaero** | Data Science & Aerospace Enthusiast
-📍 *Toulouse, France*
+*from Toulouse, France*
 
 ---
 
-### 🚀 About Me
+### About Me
 I am an engineering student passionate about bridging the gap between **theoretical mathematics** and **concrete real-world applications**.
 
 My focus is on **Data Science** and **Predictive Modeling**. I enjoy transforming raw, unstructured data into actionable strategic insights. Whether it's optimizing aerospace systems or predicting sports outcomes, I am driven by the challenge of building reliable and efficient algorithms.
